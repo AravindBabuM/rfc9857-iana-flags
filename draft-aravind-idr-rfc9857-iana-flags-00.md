@@ -25,10 +25,10 @@ pi:
   comments: "yes"
 author:
   -
-    ins: T. TBD
-    name: TBD
-    organization: TBD
-    email: tbd@example.com
+    fullname: "Aravind Babu MahendraBabu"
+    organization: "Cisco Systems, Inc."
+    country: "India"
+    email: "aramahen@cisco.com"
 normative:
   RFC8126:
   RFC9552:
