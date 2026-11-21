@@ -34,13 +34,6 @@ normative:
   RFC9552:
   RFC9857:
 informative:
-  IANA-BGP-LS:
-    title: "Border Gateway Protocol - Link State (BGP-LS) Parameters"
-    target: "https://www.iana.org/assignments/bgp-ls-parameters"
-    author:
-      -
-        org: "Internet Assigned Numbers Authority"
-    date: "2026-10-12"
 
 --- abstract
 
@@ -68,7 +61,8 @@ any encoding, semantics, or procedure in RFC 9857.
 
 IANA is requested to create the registries specified in the following
 subsections under the "Border Gateway Protocol - Link State (BGP-LS)
-Parameters" registry group {{IANA-BGP-LS}}.
+Parameters" registry group
+<https://www.iana.org/assignments/bgp-ls-parameters>.
 
 Allocations in each registry are to be made using the Expert Review policy
 defined in {{RFC8126}}.  The guidance for designated experts in Section 7.2
