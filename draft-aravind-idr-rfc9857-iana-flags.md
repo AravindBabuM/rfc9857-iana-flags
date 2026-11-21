@@ -1,7 +1,7 @@
 ---
 title: "IANA Registries for Flags in BGP-LS Segment Routing Policy Extensions"
 abbrev: "RFC 9857 Flag Registries"
-docname: draft-aravind-idr-rfc9857-iana-flags-00
+docname: draft-aravind-idr-rfc9857-iana-flags-latest
 date: "2026-11-21"
 category: std
 ipr: trust200902
