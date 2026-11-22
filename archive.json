@@ -1,0 +1,88 @@
+{
+  "magic": "E!vIA5L86J2I",
+  "timestamp": "2026-11-22T05:29:30.551539+00:00",
+  "repo": "AravindBabuM/rfc9857-iana-flags",
+  "labels": [
+    {
+      "name": "accessibility",
+      "description": "Barrier affecting people with disabilities",
+      "color": "f143ab"
+    },
+    {
+      "name": "bug",
+      "description": "Something isn't working",
+      "color": "d73a4a"
+    },
+    {
+      "name": "documentation",
+      "description": "Improvements or additions to documentation",
+      "color": "0075ca"
+    },
+    {
+      "name": "duplicate",
+      "description": "This issue or pull request already exists",
+      "color": "cfd3d7"
+    },
+    {
+      "name": "enhancement",
+      "description": "New feature or request",
+      "color": "a2eeef"
+    },
+    {
+      "name": "good first issue",
+      "description": "Good for newcomers",
+      "color": "7057ff"
+    },
+    {
+      "name": "help wanted",
+      "description": "Extra attention is needed",
+      "color": "008672"
+    },
+    {
+      "name": "invalid",
+      "description": "This doesn't seem right",
+      "color": "e4e669"
+    },
+    {
+      "name": "question",
+      "description": "Further information is requested",
+      "color": "d876e3"
+    },
+    {
+      "name": "wontfix",
+      "description": "This will not be worked on",
+      "color": "ffffff"
+    }
+  ],
+  "issues": [],
+  "pulls": [
+    {
+      "number": 1,
+      "id": "PR_kwDOV2IsRc8AAAABQzdtsQ",
+      "title": "Add RFC 9857 IANA flag registries draft",
+      "url": "https://github.com/AravindBabuM/rfc9857-iana-flags/pull/1",
+      "state": "OPEN",
+      "author": "AravindBabuM",
+      "authorAssociation": "OWNER",
+      "assignees": [
+        "AravindBabuM"
+      ],
+      "labels": [],
+      "body": "## Summary\r\n\r\n- replace the starter Internet-Draft template with `draft-aravind-idr-rfc9857-iana-flags-00.md`\r\n- create the twelve missing flag registries for the BGP-LS SR Policy fields defined by RFC 9857\r\n- use Expert Review with RFC 9552 designated-expert guidance\r\n\r\n## Validation\r\n\r\n- parsed the kramdown-rfc YAML metadata\r\n- verified all twelve registry tables are present\r\n- ran `git diff --check`",
+      "createdAt": "2026-11-21T01:03:36Z",
+      "updatedAt": "2026-11-21T01:54:58Z",
+      "baseRepository": "AravindBabuM/rfc9857-iana-flags",
+      "baseRefName": "main",
+      "baseRefOid": "29523bb095e8e2a485daff8e0c25a9623de5889f",
+      "headRepository": "AravindBabuM/rfc9857-iana-flags",
+      "headRefName": "add-rfc9857-iana-flag-registries",
+      "headRefOid": "12c99bcacd521e50afb5ee6c837968ed41757021",
+      "closedAt": null,
+      "mergedAt": null,
+      "mergedBy": null,
+      "mergeCommit": null,
+      "comments": [],
+      "reviews": []
+    }
+  ]
+}
