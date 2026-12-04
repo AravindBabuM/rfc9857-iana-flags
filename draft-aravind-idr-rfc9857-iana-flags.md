@@ -39,9 +39,10 @@ informative:
 
 RFC 9857 defines several flag fields for the advertisement of Segment
 Routing Policy information using BGP Link State (BGP-LS), but it does not
-create IANA registries for those fields.  This document creates the missing
-registries and populates them with the allocations defined by RFC 9857.  It
-makes no change to the protocol encodings or procedures of RFC 9857.
+create IANA registries for those fields.  This document updates RFC 9857 by
+creating the missing registries and populating them with the allocations
+defined by RFC 9857.  It makes no change to the protocol encodings or
+procedures of RFC 9857.
 
 --- middle
 
