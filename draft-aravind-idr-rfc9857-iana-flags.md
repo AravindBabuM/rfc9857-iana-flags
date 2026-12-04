@@ -9,8 +9,8 @@ submissiontype: IETF
 consensus: true
 updates: 9857
 v: 3
-area: Routing
-workgroup: Inter-Domain Routing
+area: "Routing"
+workgroup: "Inter-Domain Routing"
 keyword:
   - BGP-LS
   - Segment Routing
