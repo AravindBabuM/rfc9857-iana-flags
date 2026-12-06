@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-12-04T00:03:01.614079+00:00",
+  "timestamp": "2026-12-06T06:11:15.629407+00:00",
   "repo": "AravindBabuM/rfc9857-iana-flags",
   "labels": [
     {
@@ -61,7 +61,7 @@
       "id": "PR_kwDOV2IsRc8AAAABQzdtsQ",
       "title": "Add RFC 9857 IANA flag registries draft",
       "url": "https://github.com/AravindBabuM/rfc9857-iana-flags/pull/1",
-      "state": "OPEN",
+      "state": "MERGED",
       "author": "AravindBabuM",
       "authorAssociation": "OWNER",
       "assignees": [
@@ -70,17 +70,19 @@
       "labels": [],
       "body": "## Summary\r\n\r\n- replace the starter Internet-Draft template with `draft-aravind-idr-rfc9857-iana-flags-00.md`\r\n- create the twelve missing flag registries for the BGP-LS SR Policy fields defined by RFC 9857\r\n- use Expert Review with RFC 9552 designated-expert guidance\r\n\r\n## Validation\r\n\r\n- parsed the kramdown-rfc YAML metadata\r\n- verified all twelve registry tables are present\r\n- ran `git diff --check`",
       "createdAt": "2026-11-21T01:03:36Z",
-      "updatedAt": "2026-11-21T01:54:58Z",
+      "updatedAt": "2026-12-04T05:44:19Z",
       "baseRepository": "AravindBabuM/rfc9857-iana-flags",
       "baseRefName": "main",
       "baseRefOid": "29523bb095e8e2a485daff8e0c25a9623de5889f",
       "headRepository": "AravindBabuM/rfc9857-iana-flags",
       "headRefName": "add-rfc9857-iana-flag-registries",
-      "headRefOid": "12c99bcacd521e50afb5ee6c837968ed41757021",
-      "closedAt": null,
-      "mergedAt": null,
-      "mergedBy": null,
-      "mergeCommit": null,
+      "headRefOid": "b63fa2bb29afee5c9708d6d00df6e7b299c21641",
+      "closedAt": "2026-12-04T05:44:18Z",
+      "mergedAt": "2026-12-04T05:44:18Z",
+      "mergedBy": "AravindBabuM",
+      "mergeCommit": {
+        "oid": "70302f564501f1e37e726044b36f1f186b7bd4b4"
+      },
       "comments": [],
       "reviews": []
     }
