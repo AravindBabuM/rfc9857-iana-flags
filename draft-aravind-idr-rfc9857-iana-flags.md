@@ -2,7 +2,7 @@
 title: "IANA Registries for Flags in BGP-LS Segment Routing Policy Extensions"
 abbrev: "RFC 9857 Flag Registries"
 docname: draft-aravind-idr-rfc9857-iana-flags-latest
-date: "2026-12-04"
+date: "2026-12-12"
 category: std
 ipr: trust200902
 submissiontype: IETF
@@ -31,7 +31,6 @@ author:
     email: "aramahen@cisco.com"
 normative:
   RFC8126:
-  RFC9552:
   RFC9857:
 informative:
 
@@ -39,9 +38,10 @@ informative:
 
 RFC 9857 defines several flag fields for the advertisement of Segment
 Routing Policy information using BGP Link State (BGP-LS), but it does not
-create IANA registries for those fields.  This document creates the missing
-registries and populates them with the allocations defined by RFC 9857.  It
-makes no change to the protocol encodings or procedures of RFC 9857.
+create IANA registries for those fields.  This document updates RFC 9857 by
+creating the missing registries and populating them with the allocations
+defined by RFC 9857.  It makes no change to the protocol encodings or
+procedures of RFC 9857.
 
 --- middle
 
@@ -64,9 +64,9 @@ subsections under the "Border Gateway Protocol - Link State (BGP-LS)
 Parameters" registry group
 <https://www.iana.org/assignments/bgp-ls-parameters>.
 
-Allocations in each registry are to be made using the Expert Review policy
-defined in {{RFC8126}}.  The guidance for designated experts in Section 7.2
-of {{RFC9552}} applies to all of these registries.
+Each registry records the bit position, a short description of the flag, and
+a reference to the defining specification.  Future assignments in each
+registry require Standards Action as defined in Section 4.9 of {{RFC8126}}.
 
 ## SR Policy Candidate Path Descriptor Flags {#cp-descriptor-flags}
 
@@ -277,8 +277,6 @@ considerations of {{RFC9857}}.
 # Security Considerations {#security}
 
 This document creates IANA registries and makes no change to the security
-considerations of {{RFC9857}}.  The Expert Review process is intended to
-prevent conflicting flag assignments and to ensure that the semantics and
-operational consequences of new flags are adequately documented.
+considerations of {{RFC9857}}.
 
 --- back
