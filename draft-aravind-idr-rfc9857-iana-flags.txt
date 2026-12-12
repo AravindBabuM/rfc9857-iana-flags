@@ -6,7 +6,7 @@ Inter-Domain Routing                                  A. B. MahendraBabu
 Internet-Draft                                       Cisco Systems, Inc.
 Updates: 9857 (if approved)                                December 2026
 Intended status: Standards Track                                        
-Expires: 7 June 2027
+Expires: 15 June 2027
 
 
  IANA Registries for Flags in BGP-LS Segment Routing Policy Extensions
@@ -16,10 +16,21 @@ Abstract
 
    RFC 9857 defines several flag fields for the advertisement of Segment
    Routing Policy information using BGP Link State (BGP-LS), but it does
-   not create IANA registries for those fields.  This document creates
-   the missing registries and populates them with the allocations
-   defined by RFC 9857.  It makes no change to the protocol encodings or
-   procedures of RFC 9857.
+   not create IANA registries for those fields.  This document updates
+   RFC 9857 by creating the missing registries and populating them with
+   the allocations defined by RFC 9857.  It makes no change to the
+   protocol encodings or procedures of RFC 9857.
+
+Discussion Venues
+
+   This note is to be removed before publishing as an RFC.
+
+   Discussion of this document takes place on the Inter-Domain Routing
+   Working Group mailing list (idr@ietf.org), which is archived at
+   https://mailarchive.ietf.org/arch/browse/idr/.
+
+   Source for this draft and an issue tracker can be found at
+   https://github.com/AravindBabuM/rfc9857-iana-flags.
 
 Status of This Memo
 
@@ -94,9 +105,10 @@ Table of Contents
    Parameters" registry group https://www.iana.org/assignments/bgp-ls-
    parameters (https://www.iana.org/assignments/bgp-ls-parameters).
 
-   Allocations in each registry are to be made using the Expert Review
-   policy defined in [RFC8126].  The guidance for designated experts in
-   Section 7.2 of [RFC9552] applies to all of these registries.
+   Each registry records the bit position, a short description of the
+   flag, and a reference to the defining specification.  Future
+   assignments in each registry require Standards Action as defined in
+   Section 4.9 of [RFC8126].
 
 2.1.  SR Policy Candidate Path Descriptor Flags
 
@@ -431,10 +443,7 @@ Table of Contents
 4.  Security Considerations
 
    This document creates IANA registries and makes no change to the
-   security considerations of [RFC9857].  The Expert Review process is
-   intended to prevent conflicting flag assignments and to ensure that
-   the semantics and operational consequences of new flags are
-   adequately documented.
+   security considerations of [RFC9857].
 
 5.  Normative References
 
@@ -442,11 +451,6 @@ Table of Contents
               Writing an IANA Considerations Section in RFCs", BCP 26,
               RFC 8126, DOI 10.17487/RFC8126, June 2017,
               <https://www.rfc-editor.org/rfc/rfc8126>.
-
-   [RFC9552]  Talaulikar, K., Ed., "Distribution of Link-State and
-              Traffic Engineering Information Using BGP", RFC 9552,
-              DOI 10.17487/RFC9552, December 2023,
-              <https://www.rfc-editor.org/rfc/rfc9552>.
 
    [RFC9857]  Previdi, S., Talaulikar, K., Ed., Dong, J., Gredler, H.,
               and J. Tantsura, "Advertisement of Segment Routing
