@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-12-10T13:23:26.084762+00:00",
+  "timestamp": "2026-12-13T11:59:26.159883+00:00",
   "repo": "AravindBabuM/rfc9857-iana-flags",
   "labels": [
     {
@@ -82,6 +82,34 @@
       "mergedBy": "AravindBabuM",
       "mergeCommit": {
         "oid": "70302f564501f1e37e726044b36f1f186b7bd4b4"
+      },
+      "comments": [],
+      "reviews": []
+    },
+    {
+      "number": 2,
+      "id": "PR_kwDOV2IsRc8AAAABWPWcJQ",
+      "title": "Use Standards Action for RFC 9857 flag registries",
+      "url": "https://github.com/AravindBabuM/rfc9857-iana-flags/pull/2",
+      "state": "MERGED",
+      "author": "AravindBabuM",
+      "authorAssociation": "OWNER",
+      "assignees": [],
+      "labels": [],
+      "body": "## Summary\n\n- change future assignments in all RFC 9857 flag registries to Standards Action under RFC 8126 Section 4.9\n- remove RFC 9552 designated-expert guidance and its reference\n- remove the obsolete Expert Review text from the Security Considerations\n- update the draft date for revision -01\n\n## Rationale\n\nAddresses the IDR chairs' review comments. Early allocation remains a separate BCP 100 process and is not added to the permanent registry instructions.\n\n## Validation\n\n- `git diff --check`\n- [Update Editor's Copy workflow passed](https://github.com/AravindBabuM/rfc9857-iana-flags/actions/runs/48927134969)",
+      "createdAt": "2026-12-12T03:50:12Z",
+      "updatedAt": "2026-12-12T04:03:56Z",
+      "baseRepository": "AravindBabuM/rfc9857-iana-flags",
+      "baseRefName": "main",
+      "baseRefOid": "b392340afdf90ac4ac83272fe56064bd2633d9c2",
+      "headRepository": "AravindBabuM/rfc9857-iana-flags",
+      "headRefName": "v01",
+      "headRefOid": "f1a44c087b31a324f336e04e7d4cdfdff1e39bd2",
+      "closedAt": "2026-12-12T04:03:56Z",
+      "mergedAt": "2026-12-12T04:03:56Z",
+      "mergedBy": "AravindBabuM",
+      "mergeCommit": {
+        "oid": "cb2bd8fed5791467ecc53460099e723cb4c12e59"
       },
       "comments": [],
       "reviews": []
