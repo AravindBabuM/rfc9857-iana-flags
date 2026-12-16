@@ -42,9 +42,10 @@ RFC 9857 defines several flag fields for the advertisement of Segment
 Routing Policy information using BGP Link State (BGP-LS), but it does not
 create IANA registries for those fields.  This document updates RFC 9857 by
 creating the missing registries and populating them with the allocations
-defined by RFC 9857.  It also assigns flag bits for SR Policy
-operational-state extensions under development in the IDR Working Group.  It
-makes no change to the protocol encodings or procedures of RFC 9857.
+defined by RFC 9857.  It also requests BGP-LS TLV code points and assigns
+flag bits for SR Policy operational-state extensions under development in
+the IDR Working Group.  It makes no change to the protocol encodings or
+procedures of RFC 9857.
 
 --- middle
 
@@ -57,8 +58,9 @@ assignments and requires unrecognized bits to be ignored, it does not create
 IANA registries to manage future assignments.
 
 This document updates RFC 9857 by creating the missing registries and
-recording the flag assignments already specified there.  It also assigns
-code points from two of those registries for flags defined by
+recording the flag assignments already specified there.  It also requests
+BGP-LS TLV code points and assigns code points from two of the new flag
+registries for extensions defined by
 {{I-D.ietf-idr-bgp-ls-sr-policy-admin-flags}}.  It does not change any
 encoding, semantics, or procedure in RFC 9857.
 
@@ -279,6 +281,24 @@ registry for the one-octet Flags field of the SR Segment List Metric sub-TLV
 | 3 | Computed metric value present (V-Flag) | RFC 9857 |
 | 4-7 | Unassigned | |
 {: #tab-segment-list-metric-flags title="SR Segment List Metric Flags"}
+
+## Additional BGP-LS TLV Code Point Allocations {#admin-flags-tlvs}
+
+IANA maintains the "BGP-LS NLRI and Attribute TLVs" registry under the
+"Border Gateway Protocol - Link State (BGP-LS) Parameters" registry group.
+IANA is requested to allocate two distinct code points from this registry for
+the extensions defined by
+{{I-D.ietf-idr-bgp-ls-sr-policy-admin-flags}}, as follows:
+
+| Value | Description | Reference |
+|---:|---|---|
+| TBD1 | SR Maximum Segment Lists Constraint | {{I-D.ietf-idr-bgp-ls-sr-policy-admin-flags}}, Section 5.1 |
+| TBD2 | SR Policy Pre-emption Priority | {{I-D.ietf-idr-bgp-ls-sr-policy-admin-flags}}, Section 6 |
+{: #tab-admin-flags-tlvs title="Additional BGP-LS TLV Code Point Allocations"}
+
+The registration policy for this registry is Expert Review as specified in
+{{RFC9552}}.  The values TBD1 and TBD2 are to be replaced by the values
+assigned by IANA.
 
 # Manageability Considerations {#manageability}
 
