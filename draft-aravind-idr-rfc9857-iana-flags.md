@@ -2,7 +2,7 @@
 title: "IANA Registries for Flags in BGP-LS Segment Routing Policy Extensions"
 abbrev: "RFC 9857 Flag Registries"
 docname: draft-aravind-idr-rfc9857-iana-flags-latest
-date: "2026-12-12"
+date: "2026-12-16"
 category: std
 ipr: trust200902
 submissiontype: IETF
@@ -30,7 +30,9 @@ author:
     country: "India"
     email: "aramahen@cisco.com"
 normative:
+  I-D.ietf-idr-bgp-ls-sr-policy-admin-flags:
   RFC8126:
+  RFC9552:
   RFC9857:
 informative:
 
@@ -40,7 +42,9 @@ RFC 9857 defines several flag fields for the advertisement of Segment
 Routing Policy information using BGP Link State (BGP-LS), but it does not
 create IANA registries for those fields.  This document updates RFC 9857 by
 creating the missing registries and populating them with the allocations
-defined by RFC 9857.  It makes no change to the protocol encodings or
+defined by RFC 9857.  It also requests BGP-LS TLV code points and assigns
+flag bits for SR Policy operational-state extensions under development in
+the IDR Working Group.  It makes no change to the protocol encodings or
 procedures of RFC 9857.
 
 --- middle
@@ -53,9 +57,12 @@ contain flag fields.  Although RFC 9857 specifies the initial flag
 assignments and requires unrecognized bits to be ignored, it does not create
 IANA registries to manage future assignments.
 
-This document updates RFC 9857 only by creating the missing registries and
-recording the flag assignments already specified there.  It does not change
-any encoding, semantics, or procedure in RFC 9857.
+This document updates RFC 9857 by creating the missing registries and
+recording the flag assignments already specified there.  It also requests
+BGP-LS TLV code points and assigns code points from two of the new flag
+registries for extensions defined by
+{{I-D.ietf-idr-bgp-ls-sr-policy-admin-flags}}.  It does not change any
+encoding, semantics, or procedure in RFC 9857.
 
 # IANA Considerations {#iana}
 
@@ -64,9 +71,9 @@ subsections under the "Border Gateway Protocol - Link State (BGP-LS)
 Parameters" registry group
 <https://www.iana.org/assignments/bgp-ls-parameters>.
 
-Each registry records the bit position, a short description of the flag, and
-a reference to the defining specification.  Future assignments in each
-registry require Standards Action as defined in Section 4.9 of {{RFC8126}}.
+Allocations in each registry are to be made using the Expert Review policy
+defined in {{RFC8126}}.  The guidance for designated experts in Section 7.2
+of {{RFC9552}} applies to all of these registries.
 
 ## SR Policy Candidate Path Descriptor Flags {#cp-descriptor-flags}
 
@@ -131,7 +138,11 @@ registry for the two-octet Flags field of the SR Candidate Path State TLV
 | 8 | Drop-Upon-Invalid enabled (I-Flag) | RFC 9857 |
 | 9 | Eligible for use as a transit policy (T-Flag) | RFC 9857 |
 | 10 | Drop-Upon-Invalid active (U-Flag) | RFC 9857 |
-| 11-15 | Unassigned | |
+| 11 | Backup ineligible (BI-Flag) | {{I-D.ietf-idr-bgp-ls-sr-policy-admin-flags}} |
+| 12 | Ignore service route Prefix SID (IS-Flag) | {{I-D.ietf-idr-bgp-ls-sr-policy-admin-flags}} |
+| 13 | Candidate path eligible (PE-Flag) | {{I-D.ietf-idr-bgp-ls-sr-policy-admin-flags}} |
+| 14 | Install final node SID (IFN-Flag) | {{I-D.ietf-idr-bgp-ls-sr-policy-admin-flags}} |
+| 15 | Unassigned | |
 {: #tab-cp-state-flags title="SR Candidate Path State Flags"}
 
 ## SR Candidate Path Constraints Flags {#cp-constraints-flags}
@@ -235,7 +246,9 @@ Section 5.7 of {{RFC9857}} and to populate it as follows:
 | 6 | All SIDs belong to the specified algorithm (A-Flag) | RFC 9857 |
 | 7 | All SIDs belong to the specified topology (T-Flag) | RFC 9857 |
 | 8 | SID list removed due to a monitoring fault (M-Flag) | RFC 9857 |
-| 9-15 | Unassigned | |
+| 9 | Administrative shut (S-Flag) | {{I-D.ietf-idr-bgp-ls-sr-policy-admin-flags}} |
+| 10 | Segment list eligible (PE-Flag) | {{I-D.ietf-idr-bgp-ls-sr-policy-admin-flags}} |
+| 11-15 | Unassigned | |
 {: #tab-segment-list-flags title="SR Segment List Flags"}
 
 ## SR Segment Flags {#segment-flags}
@@ -269,6 +282,24 @@ registry for the one-octet Flags field of the SR Segment List Metric sub-TLV
 | 4-7 | Unassigned | |
 {: #tab-segment-list-metric-flags title="SR Segment List Metric Flags"}
 
+## Additional BGP-LS TLV Code Point Allocations {#admin-flags-tlvs}
+
+IANA maintains the "BGP-LS NLRI and Attribute TLVs" registry under the
+"Border Gateway Protocol - Link State (BGP-LS) Parameters" registry group.
+IANA is requested to allocate two distinct code points from this registry for
+the extensions defined by
+{{I-D.ietf-idr-bgp-ls-sr-policy-admin-flags}}, as follows:
+
+| Value | Description | Reference |
+|---:|---|---|
+| TBD1 | SR Maximum Segment Lists Constraint | {{I-D.ietf-idr-bgp-ls-sr-policy-admin-flags}}, Section 5.1 |
+| TBD2 | SR Policy Pre-emption Priority | {{I-D.ietf-idr-bgp-ls-sr-policy-admin-flags}}, Section 6 |
+{: #tab-admin-flags-tlvs title="Additional BGP-LS TLV Code Point Allocations"}
+
+The registration policy for this registry is Expert Review as specified in
+{{RFC9552}}.  The values TBD1 and TBD2 are to be replaced by the values
+assigned by IANA.
+
 # Manageability Considerations {#manageability}
 
 This document creates IANA registries and makes no change to the manageability
@@ -277,6 +308,8 @@ considerations of {{RFC9857}}.
 # Security Considerations {#security}
 
 This document creates IANA registries and makes no change to the security
-considerations of {{RFC9857}}.
+considerations of {{RFC9857}}.  The Expert Review process is intended to
+prevent conflicting flag assignments and to ensure that the semantics and
+operational consequences of new flags are adequately documented.
 
 --- back
