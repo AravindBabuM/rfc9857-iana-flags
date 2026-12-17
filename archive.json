@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-12-15T18:41:06.050215+00:00",
+  "timestamp": "2026-12-17T04:54:29.048833+00:00",
   "repo": "AravindBabuM/rfc9857-iana-flags",
   "labels": [
     {
@@ -111,6 +111,34 @@
       "mergeCommit": {
         "oid": "cb2bd8fed5791467ecc53460099e723cb4c12e59"
       },
+      "comments": [],
+      "reviews": []
+    },
+    {
+      "number": 3,
+      "id": "PR_kwDOV2IsRc8AAAABXWUVjQ",
+      "title": "Restore Expert Review and allocate admin flags",
+      "url": "https://github.com/AravindBabuM/rfc9857-iana-flags/pull/3",
+      "state": "OPEN",
+      "author": "AravindBabuM",
+      "authorAssociation": "OWNER",
+      "assignees": [
+        "AravindBabuM"
+      ],
+      "labels": [],
+      "body": "## Summary\r\n\r\n- Restore **Expert Review** for the RFC 9857 flag registries and apply the designated-expert guidance in RFC 9552, Section 7.2.\r\n- Create the missing BGP-LS flag registries and populate their initial allocations from RFC 9857.\r\n- Add `draft-ietf-idr-bgp-ls-sr-policy-admin-flags` as a normative reference and allocate:\r\n  - Candidate Path State bits 11-14: BI-Flag, IS-Flag, PE-Flag, and IFN-Flag.\r\n  - Segment List bits 9-10: S-Flag and PE-Flag.\r\n- Request two code points from the BGP-LS NLRI and Attribute TLVs registry:\r\n  - TBD1: SR Maximum Segment Lists Constraint.\r\n  - TBD2: SR Policy Pre-emption Priority.\r\n- Update the draft date, abstract, introduction, IANA considerations, and security text.\r\n\r\n## Validation\r\n\r\n- `make`\r\n- `make check`\r\n- `make next`\r\n\r\nAll GitHub checks are passing.",
+      "createdAt": "2026-12-16T09:30:36Z",
+      "updatedAt": "2026-12-16T12:25:18Z",
+      "baseRepository": "AravindBabuM/rfc9857-iana-flags",
+      "baseRefName": "main",
+      "baseRefOid": "cb2bd8fed5791467ecc53460099e723cb4c12e59",
+      "headRepository": "AravindBabuM/rfc9857-iana-flags",
+      "headRefName": "v02",
+      "headRefOid": "fb814d591560217ee1c2986148e3a244c0e3a9c7",
+      "closedAt": null,
+      "mergedAt": null,
+      "mergedBy": null,
+      "mergeCommit": null,
       "comments": [],
       "reviews": []
     }
